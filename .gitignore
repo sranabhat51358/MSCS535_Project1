@@ -1,0 +1,17 @@
+# Build Outputs
+target/
+build/
+bin/
+
+# IDE Configuration Files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+
+# macOS System Files
+.DS_Store
